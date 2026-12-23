@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: ghostline
-    runtime: node
-    buildCommand: npm install
-    startCommand: node server.js
